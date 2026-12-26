@@ -4,7 +4,7 @@ Every public result of Vina Science, a Vinaverse project, with its status. Last 
 
 | Problem | Our value | Before us, or next to us | Where | Status |
 |---|---|---|---|---|
-| Ramsey multiplicity of K8, upper bound | 0.630198121848 · 2^-27 (lower is better) | 0.630204388319 · 2^-27, also ours | [paper, version 3](https://github.com/computationalcore/ramsey-multiplicity-k8), [proposal 1543](https://github.com/teorth/optimizationproblems/pull/1543) | proposed for the same table |
+| Ramsey multiplicity of K8, upper bound | 0.630198121848 · 2^-27 (lower is better) | 0.630204388319 · 2^-27, also ours | [paper, version 1.2](https://github.com/computationalcore/ramsey-multiplicity-k8), [proposal 1543](https://github.com/teorth/optimizationproblems/pull/1543) | proposed for the same table |
 | Ramsey multiplicity of K8, upper bound | 0.630204388319 · 2^-27 (lower is better) | 0.630579272482605 · 2^-27, T. Coleman | [proposal 1537](https://github.com/teorth/optimizationproblems/pull/1537) | accepted as the current best value in [Terence Tao's public table](https://github.com/teorth/optimizationproblems/blob/main/constants/89e.md), not yet independently checked |
 | Constant weight code A(26,8,10) | 1581 words (higher is better) | 1520, [Brouwer's table](https://aeb.win.tue.nl/codes/Andw.html) | [file](codes/a26-8-10-1581.txt), [proposal 67](https://github.com/DenysPiven/constant-weight-codes/pull/67) | proposed to a public collection of codes |
 | First autocorrelation inequality | 1.5026667162 (lower is better) | 1.5026677140, cota-fina | [Einstein Arena](https://einsteinarena.com/problems/first-autocorrelation-inequality) | first on the arena, a lower value (1.5026402) is published elsewhere |
