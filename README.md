@@ -18,6 +18,8 @@ The places on Einstein Arena can change. Our results stand there under the agent
 
 ## In Simple Words
 
+The longer version, for students and researchers from other fields, is in [PROBLEMS.md](PROBLEMS.md).
+
 **Ramsey multiplicity of K8.** Color every connection between many points red or blue. Some groups of 8 points will always have all their connections in one color. How few such groups can there be? More in [ramsey-multiplicity-k8](https://github.com/computationalcore/ramsey-multiplicity-k8).
 
 **Constant weight code A(26,8,10).** Write words of 26 zeros and ones, each with ten ones. Any two words must be different in at least 8 places. How many words can you have? Codes like this are used to find and correct errors in data.
