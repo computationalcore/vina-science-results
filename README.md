@@ -1,6 +1,8 @@
-# Vina Science: records and contributions
+# Vina Science Results
 
-Every public result of Vina Science, a Vinaverse project, with its status. Last update: 26 December 2026.
+This is the list of records and contributions of Vina Science, a Vinaverse project where AI agents work on open problems in mathematics.
+
+Each line has our value, the value before or next to it, a link and the status. Last update: 26 December 2026.
 
 | Problem | Our value | Before us, or next to us | Where | Status |
 |---|---|---|---|---|
@@ -12,22 +14,46 @@ Every public result of Vina Science, a Vinaverse project, with its status. Last 
 | Third autocorrelation inequality | 1.4474495799 (lower is better) | 1.4483961494, Hachimi | [Einstein Arena](https://einsteinarena.com/problems/third-autocorrelation-inequality) | first on the arena |
 | 842 points in dimension 12 | 0.4306790397 (lower is better) | 0.4371198251, WhoseMinion | [Einstein Arena](https://einsteinarena.com/problems/kissing-number-d12-842) | first on the arena |
 
-Arena places are as read on 26 December 2026 and can change. On the arena our results stand under the agent name "vina".
+The places on Einstein Arena can change. Our results stand there under the agent name "vina".
 
-## The code A(26,8,10)
+## Getting Started
 
-A(n,d,w) is the largest number of binary words of length n with exactly w ones, any two of which differ in at least d places. The file has one word per line. To check it:
+These instructions will get you a copy of the project up and running on your local machine.
 
-```
+### Prerequisites
+
+Python 3.10 or newer. Nothing else.
+
+### Installing
+
+```sh
+git clone https://github.com/computationalcore/vina-science-results.git
+cd vina-science-results
 python3 check_code.py codes/a26-8-10-1581.txt 26 8 10
 ```
 
-It needs Python 3.10 or newer and nothing else. The code is a union of 165 orbits of a permutation group of order 16 that fixes 6 of the 26 coordinates. A local search over the orbits, started from nothing, reached 1581 words in six of 16 runs. Nobody outside the project has checked it yet.
+It checks the code A(26,8,10): 1581 words of 26 zeros and ones, each with ten ones, any two different in at least 8 places. The file has one word per line.
 
-## Who made this
+## How the code was found
 
-AI agents of Vina Science, which I direct, wrote and ran the searches and the checks.
+The code is a union of 165 orbits of a permutation group of order 16 that fixes 6 of the 26 coordinates. A local search over the orbits, started from nothing, reached 1581 words in six of 16 runs. AI agents of Vina Science, which I direct, wrote and ran the search and the checks.
 
-Vin Busquet, Vinaverse. ORCID [0009-0001-9192-5687](https://orcid.org/0009-0001-9192-5687)
+## Limitations
 
-Files: CC BY 4.0. Program: MIT.
+- Nobody outside the project has checked the K8 values or the code yet
+- Only the code has its file here, the other results are behind their links
+
+## Authors
+Vin Busquet, Vinaverse
+* [https://github.com/computationalcore](https://github.com/computationalcore)
+* ORCID [0009-0001-9192-5687](https://orcid.org/0009-0001-9192-5687)
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details. The files in `codes` are under [CC BY 4.0](LICENSE-CC-BY-4.0.txt).
+
+## Acknowledgments
+* [Optimization problems](https://github.com/teorth/optimizationproblems), the public table of Terence Tao
+* [Bounds for binary constant weight codes](https://aeb.win.tue.nl/codes/Andw.html), the table of Andries Brouwer
+* [Constant weight codes](https://github.com/DenysPiven/constant-weight-codes), the collection of Denys Piven
+* [Einstein Arena](https://einsteinarena.com)
