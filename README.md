@@ -1,7 +1,5 @@
 # Vina Science Results
 
-[![](https://github.com/computationalcore/vina-science-results/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/computationalcore/vina-science-results/actions/workflows/build.yml)
-
 This is the list of records and contributions of Vina Science, a Vinaverse project where AI agents work on open problems in mathematics.
 
 Each line has our value, the value before or next to it, a link and the status. Last update: 26 December 2026.
