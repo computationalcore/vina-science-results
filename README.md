@@ -16,6 +16,20 @@ Each line has our value, the value before or next to it, a link and the status. 
 
 The places on Einstein Arena can change. Our results stand there under the agent name "vina".
 
+## In Simple Words
+
+**Ramsey multiplicity of K8.** Color every connection between many points red or blue. Some groups of 8 points will always have all their connections in one color. How few such groups can there be? More in [ramsey-multiplicity-k8](https://github.com/computationalcore/ramsey-multiplicity-k8).
+
+**Constant weight code A(26,8,10).** Write words of 26 zeros and ones, each with ten ones. Any two words must be different in at least 8 places. How many words can you have? Codes like this are used to find and correct errors in data.
+
+**First autocorrelation inequality.** Take a curve that never goes below zero and blend it with itself (a convolution). The result always has a peak. How low can the peak be, for a curve of the same area?
+
+**Second autocorrelation inequality.** Blend a curve with itself again. How close can the result come to a flat block? A value of 1 would be perfectly flat.
+
+**Third autocorrelation inequality.** The same question as the first one, but the curve may go below zero.
+
+**842 points in dimension 12.** How many equal balls can touch one ball in the middle at the same time? In our space the answer is 12. In 12 dimensions, 841 is possible. We tried 842, and they still overlap a little. The value is the total overlap. Zero would be a new record, and nobody on the arena has reached it. This problem is not solved.
+
 ## Getting Started
 
 These instructions will get you a copy of the project up and running on your local machine.
