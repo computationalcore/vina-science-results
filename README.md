@@ -1,5 +1,7 @@
 # Vina Science Results
 
+[![](https://github.com/computationalcore/vina-science-results/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/computationalcore/vina-science-results/actions/workflows/build.yml)
+
 This is the list of records and contributions of Vina Science, a Vinaverse project where AI agents work on open problems in mathematics.
 
 Each line has our value, the value before or next to it, a link and the status. Last update: 26 December 2026.
@@ -22,17 +24,27 @@ These instructions will get you a copy of the project up and running on your loc
 
 ### Prerequisites
 
-Python 3.10 or newer. Nothing else.
+* [Python 3.10+](https://www.python.org/downloads). No other package is needed, so there is no virtual environment to create.
 
 ### Installing
 
-```sh
+```bash
 git clone https://github.com/computationalcore/vina-science-results.git
 cd vina-science-results
-python3 check_code.py codes/a26-8-10-1581.txt 26 8 10
 ```
 
-It checks the code A(26,8,10): 1581 words of 26 zeros and ones, each with ten ones, any two different in at least 8 places. The file has one word per line.
+## Usage
+
+**Check the code A(26,8,10)**
+
+```console
+$ python3 check_code.py codes/a26-8-10-1581.txt 26 8 10
+OK: 1581 words, length 26, weight 10, least distance 8
+```
+
+On Windows, use `py` instead of `python3`.
+
+The file has one word per line: 26 zeros and ones, with ten ones. Any two words are different in at least 8 places. The program reads the file and compares every pair.
 
 ## How the code was found
 
@@ -51,6 +63,10 @@ Vin Busquet, Vinaverse
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details. The files in `codes` are under [CC BY 4.0](LICENSE-CC-BY-4.0.txt).
+
+## Contributing
+
+Found a mistake, or a better value? Please [open an issue](https://github.com/computationalcore/vina-science-results/issues).
 
 ## Acknowledgments
 * [Optimization problems](https://github.com/teorth/optimizationproblems), the public table of Terence Tao
